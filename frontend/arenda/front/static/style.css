@@ -1,0 +1,3 @@
+/* Общие стили проекта. Основная верстка страниц находится прямо в HTML-шаблонах. */
+body { margin: 0; font-family: Arial, sans-serif; }
+img { max-width: 100%; }
